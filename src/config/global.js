@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Textiles en el sector de la confección',
     Description:
-      'El componente formativo “Textiles en el sector de la confección” aborda los fundamentos técnicos necesarios para identificar insumos y productos textiles de acuerdo con las necesidades del mercado. Sus contenidos integran la clasificación e identificación de fibras, la clasificación de hilos, la caracterización de textiles, los acabados, la calidad, la normatividad aplicable y la relación entre producto textil, valor agregado, tendencias de moda y decisión comercial.',
+      'Este componente formativo aborda los fundamentos técnicos necesarios para identificar insumos y productos textiles de acuerdo con las necesidades del mercado. Sus contenidos integran la clasificación e identificación de fibras, la clasificación de hilos, la caracterización de textiles, los acabados, la calidad, la normatividad aplicable y la relación entre producto textil, valor agregado, tendencias de moda y decisión comercial.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [

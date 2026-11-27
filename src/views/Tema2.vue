@@ -87,13 +87,13 @@
           .col-6.col-lg-3
             img(src='@/assets/curso/temas/t2/9.svg', alt='')         
         h4.text-center Calidad de diseño
-        p.text-center.mb-0 Define las características que el textil requiere para cumplir una función determinada. Por ejemplo, seleccionar una tela con elasticidad para prendas deportivas o una tela resistente para uniformes.      
+        p.mb-0 Define las características que el textil requiere para cumplir una función determinada. Por ejemplo, seleccionar una tela con elasticidad para prendas deportivas o una tela resistente para uniformes.      
       .col-md.tarjeta.color-secundario.p-5
         .row.justify-content-center.mb-4
           .col-6.col-lg-3
             img(src='@/assets/curso/temas/t2/10.svg', alt='')          
         h4.text-center Calidad de conformidad
-        p.text-center.mb-0 Verifica que el textil cumpla con las especificaciones previstas. Por ejemplo, revisar que el ancho, el color, la composición, el acabado y el gramaje correspondan con la ficha técnica.
+        p.mb-0 Verifica que el textil cumpla con las especificaciones previstas. Por ejemplo, revisar que el ancho, el color, la composición, el acabado y el gramaje correspondan con la ficha técnica.
     
     .row.justify-content-center.align-items-center.mb-4(data-aos='fade')
       .col-lg-8
@@ -167,49 +167,49 @@
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/13.svg' alt='')
         h4.text-center Composición
-        p.text-center Se verifica el tipo de fibra o mezcla declarada en etiqueta o ficha técnica. Este aspecto define comportamiento, cuidado, precio y aplicación del material.
+        p Se verifica el tipo de fibra o mezcla declarada en etiqueta o ficha técnica. Este aspecto define comportamiento, cuidado, precio y aplicación del material.
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/14.svg' alt='')
         h4.text-center Ancho útil
-        p.text-center Se verifica la medida real disponible para corte o aprovechamiento. Este aspecto afecta consumo, rendimiento y costos de producción.      
+        p Se verifica la medida real disponible para corte o aprovechamiento. Este aspecto afecta consumo, rendimiento y costos de producción.      
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/15.svg' alt='')
         h4.text-center Gramaje
-        p.text-center Se verifica el peso del textil por unidad de área. Este aspecto influye en caída, cuerpo, abrigo, resistencia y percepción de calidad.   
+        p Se verifica el peso del textil por unidad de área. Este aspecto influye en caída, cuerpo, abrigo, resistencia y percepción de calidad.   
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/16.svg' alt='')
         h4.text-center Encogimiento
-        p.text-center Se verifica la variación dimensional después del lavado o tratamiento. Este aspecto puede alterar talla, ajuste y estabilidad de la prenda.    
+        p Se verifica la variación dimensional después del lavado o tratamiento. Este aspecto puede alterar talla, ajuste y estabilidad de la prenda.    
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/17.svg' alt='')
         h4.text-center Solidez de color
-        p.text-center Se verifica la resistencia del color frente al lavado, frote, sudor, luz u otros factores. Este aspecto evita decoloración, transferencia de color o pérdida de apariencia.
+        p Se verifica la resistencia del color frente al lavado, frote, sudor, luz u otros factores. Este aspecto evita decoloración, transferencia de color o pérdida de apariencia.
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/18.svg' alt='')
         h4.text-center Resistencia
-        p.text-center Se verifica la capacidad del material para soportar tensión, fricción o uso frecuente. Este aspecto determina durabilidad en prendas, uniformes o productos de alto uso.
+        p Se verifica la capacidad del material para soportar tensión, fricción o uso frecuente. Este aspecto determina durabilidad en prendas, uniformes o productos de alto uso.
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/19.svg' alt='')
         h4.text-center Defectos superficiales
-        p.text-center Se verifica la presencia de manchas, barrados, nudos, rotos, líneas, diferencias de tono o irregularidades. Este aspecto afecta presentación, corte, aprovechamiento y aceptación comercial.
+        p Se verifica la presencia de manchas, barrados, nudos, rotos, líneas, diferencias de tono o irregularidades. Este aspecto afecta presentación, corte, aprovechamiento y aceptación comercial.
       .tarjeta.bg-color-6.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t2/20.svg' alt='')
         h4.text-center Acabado
-        p.text-center Se verifica la condición final del tacto, brillo, suavidad, estabilidad o protección del textil. Este aspecto aporta valor agregado y diferencia el producto frente a otros materiales. 
+        p Se verifica la condición final del tacto, brillo, suavidad, estabilidad o protección del textil. Este aspecto aporta valor agregado y diferencia el producto frente a otros materiales. 
     
     .bloque-texto-g.bloque-texto-g--inverso.bg-color-8.p-3.p-sm-4.p-md-5.mb-5(data-aos='fade')
       .bloque-texto-g__img(

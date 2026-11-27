@@ -129,31 +129,31 @@
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t1/5.svg' alt='')
         h4.text-center Revisión de etiqueta
-        p.text-center Permite reconocer composición, instrucciones de cuidado y datos del producto. Esta información sirve para verificar características básicas antes de presentar o vender el textil.
+        p Permite reconocer composición, instrucciones de cuidado y datos del producto. Esta información sirve para verificar características básicas antes de presentar o vender el textil.
       .tarjeta.bg-color-3.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t1/6.svg' alt='')
         h4.text-center Revisión táctil
-        p.text-center Permite reconocer suavidad, rigidez, textura, grosor o sensación al contacto. Esta revisión ayuda a relacionar el material con confort, uso y percepción del cliente.      
+        p Permite reconocer suavidad, rigidez, textura, grosor o sensación al contacto. Esta revisión ayuda a relacionar el material con confort, uso y percepción del cliente.      
       .tarjeta.bg-color-3.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t1/7.svg' alt='')
         h4.text-center Revisión de apariencia
-        p.text-center Permite identificar brillo, opacidad, estructura, uniformidad o apariencia superficial. Estos atributos inciden en la presentación comercial del producto.      
+        p Permite identificar brillo, opacidad, estructura, uniformidad o apariencia superficial. Estos atributos inciden en la presentación comercial del producto.      
       .tarjeta.bg-color-3.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t1/8.svg' alt='')
         h4.text-center Prueba de comportamiento
-        p.text-center Permite analizar elasticidad, recuperación, absorción o caída del material. Esta información orienta la selección de textiles según función y necesidad de mercado.      
+        p Permite analizar elasticidad, recuperación, absorción o caída del material. Esta información orienta la selección de textiles según función y necesidad de mercado.      
       .tarjeta.bg-color-3.p-4
         .row.justify-content-center.mb-3
           .col-7.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t1/9.svg' alt='')
         h4.text-center Ficha técnica del proveedor
-        p.text-center Presenta datos de composición, ancho, gramaje, acabado y uso recomendado. Su revisión sustenta argumentos de venta y clasificación del producto. 
+        p Presenta datos de composición, ancho, gramaje, acabado y uso recomendado. Su revisión sustenta argumentos de venta y clasificación del producto. 
     
     p La identificación de fibras permite explicar por qué un producto textil puede ser más fresco, resistente, elástico, liviano, abrigado o fácil de cuidar. Esta información fortalece la relación entre las características técnicas del material y las expectativas del cliente. 
     p.mb-4 Reconozca la clasificación de las fibras textiles y su relación con la selección de materiales para productos de confección.
@@ -246,6 +246,10 @@
         img.mb-3.mb-lg-5.w-80x(src='@/assets/curso/temas/t1/15.svg', alt='')
         p.mb-0 El proceso de caracterización puede realizarse mediante revisión, medición básica, consulta de ficha técnica y comparación con muestras. En contextos productivos, esta información se registra para asegurar que el textil cumpla con los requisitos de diseño, confección, calidad y comercialización.
     
+    .subt.mb-4(data-aos='fade-right')
+      img(src='@/assets/curso/temas/t1/subt.svg', alt='')
+      h3.mb-0.ms-3.me-5 Propiedades de los textiles
+
     ImagenInfografica.color-acento-botones.mb-5(data-aos='fade')
       template(v-slot:imagen)
         figure

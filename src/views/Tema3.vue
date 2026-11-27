@@ -304,14 +304,14 @@
     
     .row.justify-content-center.mb-5(data-aos='fade')
       .col-sm-6.col-lg-4.mb-3.mb-lg-0
-        .tarjeta--boton.bg-color-1.d-flex.align-items-center.p-4.h-100
-          p.mb-0 La NTC 2567 se ha empleado como referencia para la clasificación por defectos de telas de tejido plano y de tejido de punto, crudas o acabadas. Su aplicación permite identificar defectos evidentes o no evidentes, clasificar calidades y valorar el estado del material de acuerdo con su uso final. En procesos comerciales, este tipo de norma permite establecer acuerdos entre proveedor y comprador sobre aceptación, rechazo o reclasificación de rollos.
+        .tarjeta--boton.bg-color-1.p-4.h-100
+          p.mb-0 #[b La NTC 2567] se ha empleado como referencia para la clasificación por defectos de telas de tejido plano y de tejido de punto, crudas o acabadas. Su aplicación permite identificar defectos evidentes o no evidentes, clasificar calidades y valorar el estado del material de acuerdo con su uso final. En procesos comerciales, este tipo de norma permite establecer acuerdos entre proveedor y comprador sobre aceptación, rechazo o reclasificación de rollos.
       .col-sm-6.col-lg-4.mb-3.mb-lg-0
-        .tarjeta--boton.bg-color-1.d-flex.align-items-center.p-4.h-100
-          p.mb-0 La NTC 703 se ha utilizado como referencia para requisitos generales y específicos de telas de tejido plano y tejidos de punto destinadas a confección, decoración u hogar. Esta norma permite orientar la revisión de características como color, estabilidad dimensional, apariencia, comportamiento del material y requisitos pactados entre cliente y proveedor.
+        .tarjeta--boton.bg-color-1.p-4.h-100
+          p.mb-0 #[b La NTC 703] se ha utilizado como referencia para requisitos generales y específicos de telas de tejido plano y tejidos de punto destinadas a confección, decoración u hogar. Esta norma permite orientar la revisión de características como color, estabilidad dimensional, apariencia, comportamiento del material y requisitos pactados entre cliente y proveedor.
       .col-sm-6.col-lg-4.mb-3.mb-lg-0
-        .tarjeta--boton.bg-color-1.d-flex.align-items-center.p-4.h-100
-          p.mb-0 La NTC-ISO 2859, correspondiente a procedimientos de muestreo para inspección por atributos, se emplea como referente para seleccionar muestras de lotes y determinar aceptación o rechazo según planes de muestreo. En textiles, este tipo de procedimiento puede aplicarse cuando se requiere inspeccionar rollos, prendas, lotes de producción o materiales recibidos.
+        .tarjeta--boton.bg-color-1.p-4.h-100
+          p.mb-0 #[b La NTC-ISO 2859], correspondiente a procedimientos de muestreo para inspección por atributos, se emplea como referente para seleccionar muestras de lotes y determinar aceptación o rechazo según planes de muestreo. En textiles, este tipo de procedimiento puede aplicarse cuando se requiere inspeccionar rollos, prendas, lotes de producción o materiales recibidos.
     
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/subt.svg', alt='')

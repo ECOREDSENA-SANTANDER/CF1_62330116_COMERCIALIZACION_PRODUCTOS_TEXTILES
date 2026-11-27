@@ -35,48 +35,47 @@
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/3.svg' alt='')
         h4.text-center Comodidad en el uso
-        p.text-center Se relaciona con suavidad, transpirabilidad, tacto agradable y buena caída. Tiene aplicación comercial en prendas de uso diario, ropa interior, ropa infantil o prendas casuales.
+        p Se relaciona con suavidad, transpirabilidad, tacto agradable y buena caída. Tiene aplicación comercial en prendas de uso diario, ropa interior, ropa infantil o prendas casuales.
       .tarjeta.bg-color-9.p-4
         .row.justify-content-center.mb-3
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/4.svg' alt='')
         h4.text-center Durabilidad
-        p.text-center Se relaciona con resistencia al rasgado, abrasión, lavado y fricción. Tiene aplicación comercial en uniformes, dotaciones, prendas laborales o productos de alto uso.
+        p Se relaciona con resistencia al rasgado, abrasión, lavado y fricción. Tiene aplicación comercial en uniformes, dotaciones, prendas laborales o productos de alto uso.
       .tarjeta.bg-color-9.p-4
         .row.justify-content-center.mb-3
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/5.svg' alt='')
         h4.text-center Funcionalidad
-        p.text-center Se relaciona con elasticidad, repelencia al agua, secado rápido o protección. Tiene aplicación comercial en ropa deportiva, prendas exteriores, textiles técnicos o productos especializados.
+        p Se relaciona con elasticidad, repelencia al agua, secado rápido o protección. Tiene aplicación comercial en ropa deportiva, prendas exteriores, textiles técnicos o productos especializados.
       .tarjeta.bg-color-9.p-4
         .row.justify-content-center.mb-3
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/6.svg' alt='')
         h4.text-center Presentación estética
-        p.text-center Se relaciona con color, brillo, textura, estampado, estructura y acabado superficial. Tiene aplicación comercial en moda, decoración, colecciones de temporada y productos diferenciados.
+        p Se relaciona con color, brillo, textura, estampado, estructura y acabado superficial. Tiene aplicación comercial en moda, decoración, colecciones de temporada y productos diferenciados.
       .tarjeta.bg-color-9.p-4
         .row.justify-content-center.mb-3
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/7.svg' alt='')
         h4.text-center Facilidad de mantenimiento
-        p.text-center Se relaciona con estabilidad dimensional, bajo arrugado, solidez del color y cuidado sencillo. Tiene aplicación comercial en camisería, prendas institucionales, ropa de viaje o productos de rotación frecuente.
+        p Se relaciona con estabilidad dimensional, bajo arrugado, solidez del color y cuidado sencillo. Tiene aplicación comercial en camisería, prendas institucionales, ropa de viaje o productos de rotación frecuente.
       .tarjeta.bg-color-9.p-4
         .row.justify-content-center.mb-3
           .col-6.col-md-4.col-lg-6
             img(src='@/assets/curso/temas/t4/8.svg' alt='')
         h4.text-center Competitividad comercial
-        p.text-center Se relaciona con calidad, precio, disponibilidad y rendimiento. Tiene aplicación comercial en la selección de telas para producción, distribución o venta al por mayor. 
+        p Se relaciona con calidad, precio, disponibilidad y rendimiento. Tiene aplicación comercial en la selección de telas para producción, distribución o venta al por mayor. 
     
     separador
     #t_4_1.titulo-segundo.color-acento-contenido(data-aos='fade-right')
       h2 4.1 Relación del producto textil con el mercado
     
     .row.justify-content-center.align-items-center.mb-5
-      .col-lg-5.d-none.d-lg-block(data-aos='fade-left')
+      .col-lg-5.d-none.d-lg-block(data-aos='fade-right')
         img(src='@/assets/curso/temas/t4/9.png', alt='')
-      .col-lg-7(data-aos='fade-right')
+      .col-lg-7(data-aos='fade-left')
         p.mb-3 La selección comercial de un producto textil requiere revisar diferentes criterios que permiten determinar su pertinencia frente a una necesidad específica. Estos criterios facilitan la comparación entre materiales y orientan decisiones de compra, venta, producción o recomendación.
-
         p.mb-0 En este análisis, el producto textil no se valora de manera aislada, sino en relación con el uso final, el perfil del cliente, las propiedades técnicas, el precio, el rendimiento, la disponibilidad y el valor agregado. Estos aspectos permiten establecer si el material responde a una necesidad concreta del mercado y si puede presentarse con argumentos comerciales claros.
     
     .subt.mb-4(data-aos='fade-right')
